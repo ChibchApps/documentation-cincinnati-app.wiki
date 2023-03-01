@@ -1,0 +1,2 @@
+# Modulo académico - Pedcard
+## Entidades
