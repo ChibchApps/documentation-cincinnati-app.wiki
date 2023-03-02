@@ -13,6 +13,8 @@
 
 **CALIFICACIONES DE UNIDADES** - contiene habilidades calificables(pronunciación, gramática, fluidez, vocabulario, comprensión y presentación oral), el identificador del grupo, el estudiante, el instructor(docente) y la unidad.
 
+**SETTINGS DEL REPORTE** - contiene las calificaciones de las unidades para su composición parcial o final, las asistencias acumuladas de las unidades. debe mostrar un mensaje por cada habilidad calificable que varia dependiendo del porcentaje obtenido.
+
 **** - 
 
 
