@@ -13,6 +13,8 @@
 
 **CALIFICACIONES DE UNIDADES** - contiene habilidades calificables(pronunciación, gramática, fluidez, vocabulario, comprensión y presentación oral), el identificador del grupo, el estudiante, el instructor(docente) y la unidad.
 
+**** - 
+
 
 **GRUPOS** - contiene numero de lecciones vendidas, material académico (libro), lecciones por unidad, Viewpoints*, lecciones de review* y el tamaño de los módulos* (* depende de si material o libro requiere). el **Pace** del grupo se calcula curso del mismo. el numero de lecciones vendidas debe ser igual a la suma las lecciones por unidad + Viewpoints + lecciones de review.
 
@@ -22,7 +24,7 @@
 
 **ENTIDAD USUARIO** - seria necesaria para el sign in, el sign out, sign up and forgot password.
 
-**CONTROL DE ACCESO** - **Administrador global**: accede a todas las funcionalidades y módulos del aplicativo. también podrá asignar permisos específicos. **Administrativo** accede a módulos específicos y de su área de funciones.
+**CONTROL DE ACCESO** - **Administrador global**: accede a todas las funcionalidades y módulos del aplicativo. también podrá asignar permisos específicos. **Administrativo e Instructor**: accede a módulos específicos y de su área de funciones (actualizar información en especifico, permisos para ver información, entre otras). genera reportes y certificados.
 
 
 
