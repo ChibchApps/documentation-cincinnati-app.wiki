@@ -28,8 +28,10 @@
 **CONTROL DE ACCESO** - **Administrador global**: accede a todas las funcionalidades y módulos del aplicativo. también podrá asignar permisos específicos. **Administrativo e Instructor**: accede a módulos específicos y de su área de funciones (actualizar información en especifico, permisos para ver información, entre otras). genera reportes y certificados.
 ____________________________________________________________________________________________________
 
-**DASHBOARD/HOME DEL MODULO** - contendrá un espacio en blanco común, un listado de los grupos y acciones determinadas por el tipo de rol del usuario.
+**DASHBOARD/HOME DEL MODULO** - contendrá un espacio en blanco común, un listado de los grupos y acciones determinadas por el rol del usuario(se muestran o no acciones dependiendo de ello).
 
+_ejemplo visual_
+![Screenshot_1](https://user-images.githubusercontent.com/105226902/222768094-6dcf1435-45a7-4797-8d73-b47de1c6fd1e.jpg)
 
 
 
