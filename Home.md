@@ -33,5 +33,6 @@ ________________________________________________________________________________
 _ejemplo visual_
 ![Screenshot_1](https://user-images.githubusercontent.com/105226902/222768094-6dcf1435-45a7-4797-8d73-b47de1c6fd1e.jpg)
 
+**VISTA DENTRO DEL GRUPO/TARJETA PEDAGOGICA(PEDCARD)** - se compone de una fila con el nombre de los integrantes del curso, la cantidad de lecciones que contiene el grupo.
 
-
+**VISTA DEL INSTRCUTOR** - 
