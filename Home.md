@@ -7,17 +7,23 @@
 
 **UNIDADES** - contiene varias lecciones, pertenecen a un material, un numero de unidades componen un modulo lectivo calificable en un reporte y contiene temas(cada tema tiene puntos).
 
-**LIBRO o MATERIAL** - puede contener muchas unidades, módulos calificables, temas(cada tema tiene puntos) y Viewpoints.
+**LIBRO o MATERIAL** - puede contener muchas unidades, módulos calificables, temas(cada tema tiene puntos) y Viewpoints. debe estar asociado a un grupo y a un nivel.
 
-**ACTIVIDADES** - pueden ser evaluaciones o presentaciones
+**NIVEL** - puede estar asociado a un materia o libro
 
-**CALIFICACIONES DE UNIDADES** - contiene habilidades calificables(pronunciación, gramática, fluidez, vocabulario, comprensión y presentación oral), el identificador del grupo, el estudiante, el instructor(docente) y la unidad.
+**ACTIVIDADES** - pueden ser evaluaciones o presentaciones, debe estar asociada lecciones.
+
+**CALIFICACIONES DE UNIDADES (NOTAS)** - contiene habilidades calificables(pronunciación, gramática, fluidez, vocabulario, comprensión y presentación oral), el identificador del grupo, el estudiante, el instructor(docente) y la unidad.
+
+**ENTIDAD HABILIDADES COMUNICATIVAS(SKILLS)** - 
 
 **SETTINGS DEL REPORTE** - contiene las calificaciones de las unidades para su composición parcial o final, las asistencias acumuladas de las unidades. debe mostrar un mensaje por cada habilidad calificable que varia dependiendo del porcentaje obtenido.
 
 **GENERACION DE REPORTE** - se puede generar reporte de progreso parcial o final del nivel cursado por el estudiante y reporte de asistencias individuales o grupales.
 
 **GRUPOS** - contiene numero de lecciones vendidas, material académico (libro), lecciones por unidad, Viewpoints*, lecciones de review* y el tamaño de los módulos* (* depende de si material o libro requiere). el **Pace** del grupo se calcula curso del mismo. el numero de lecciones vendidas debe ser igual a la suma las lecciones por unidad + Viewpoints + lecciones de review.
+
+**PACE(paso o ritmo)** - debe ir asociado a un grupo. esto indica el estado en el que se encuentra el grupo (behind(atrasado) ahead(adelantado) on pace(ritmo normal))
 
 **PERSONAS** - pueden pertenecer a uno o mas cursos, pueden tener uno o mas roles.
 
@@ -26,6 +32,12 @@
 **ENTIDAD USUARIO** - seria necesaria para el sign in, el sign out, sign up and forgot password.
 
 **CONTROL DE ACCESO** - **Administrador global**: accede a todas las funcionalidades y módulos del aplicativo. también podrá asignar permisos específicos. **Administrativo e Instructor**: accede a módulos específicos y de su área de funciones (actualizar información en especifico, permisos para ver información, entre otras). genera reportes y certificados.
+
+**NOVEDADES(programación y gestión de horario)** - contendrá las eventualidades que surjan desde los grupos, los docentes, los estudiantes y el centro de idiomas, se contemplan 2 tipos de novedades (restrictiva e informativa) y es posible agregar otros tipos. novedad de ejemplo (el instructor x esta restringido para dictar clase a x grupo, el grupo x cancela clases del día x, el instructor x se enfermo) estas novedades se deben registrar previamente y tendrán efecto aplicable a un día, un rango de fecha o fecha indefinida.  
+
+**SESION** -  debe estar asociada a un grupo, un instructor y una novedad. posiblemente también a una unidad 
+
+**SEGUIMIENTO-AUDITORIA** - contendrá un registro (fecha y usuario) de los cambios realizados a un grupo creado y las novedades creadas
 ____________________________________________________________________________________________________
 
 **DASHBOARD/HOME DEL MODULO** - contendrá un espacio en blanco común, un listado de los grupos y acciones determinadas por el rol del usuario(se muestran o no acciones dependiendo de ello).
@@ -36,3 +48,19 @@ _ejemplo visual_
 **VISTA DENTRO DEL GRUPO/TARJETA PEDAGOGICA(PEDCARD)** - se compone de una fila con el nombre de los integrantes del curso, la cantidad de lecciones que contiene el grupo.
 
 **VISTA DEL INSTRCUTOR** - 
+
+**VISTA DEL HORARIO** - 
+
+**VISTA DE LA LECCION** - 
+
+**VISTA DEL CONTROL DE NOTAS** - 
+
+**VISTA DEL ESTUDIANTE** - 
+
+**VISTA DE NOVEDADES** -
+
+**VISTA DEL REPORTE** -  
+
+**VISTA DE LA SESION** - 
+
+
