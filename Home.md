@@ -35,19 +35,27 @@
 
 **NOVEDADES(programación y gestión de horario)** - contendrá las eventualidades que surjan desde los grupos, los docentes, los estudiantes y el centro de idiomas, se contemplan 2 tipos de novedades (restrictiva e informativa) y es posible agregar otros tipos. novedad de ejemplo (el instructor x esta restringido para dictar clase a x grupo, el grupo x cancela clases del día x, el instructor x se enfermo) estas novedades se deben registrar previamente y tendrán efecto aplicable a un día, un rango de fecha o fecha indefinida.  
 
-**SESION** -  debe estar asociada a un grupo, un instructor y una novedad. posiblemente también a una unidad 
+**SESION** -  debe estar asociada a un grupo, un instructor y una novedad. _posiblemente también a una unidad_ 
 
 **SEGUIMIENTO-AUDITORIA** - contendrá un registro (fecha y usuario) de los cambios realizados a un grupo creado y las novedades creadas
 ____________________________________________________________________________________________________
 
+## Vistas
+_ejemplos visuales_
+
+**INICIO DE SESION USUARIO** - mostrará un form de inicio de sesión básico. 
+
+![Screenshot_3](https://user-images.githubusercontent.com/105226902/223757594-7ee4d945-9704-4771-a425-656b9890b38b.jpg)
+
+
 **DASHBOARD/HOME DEL MODULO** - contendrá un espacio en blanco común, un listado de los grupos y acciones determinadas por el rol del usuario(se muestran o no acciones dependiendo de ello).
 
-_ejemplo visual_
+
 ![Screenshot_1](https://user-images.githubusercontent.com/105226902/222768094-6dcf1435-45a7-4797-8d73-b47de1c6fd1e.jpg)
 
-**VISTA DEL ADMINISTRATIVO** - 
+**VISTA DEL ADMINISTRATIVO** - contendrá un espacio en 
 
-**VISTA DEL INSTRCUTOR** - 
+**VISTA DEL INSTRUCTOR** - mostrara un espacio con acceso directo a los grupos asignados, con un color que identifique su estado de pace y  con posibilidad de modificar solo las lecciones asignadas. tendrá un espacio donde se mostrara los grupos asignados para el día siguiente
 
 **VISTA DENTRO DEL GRUPO/TARJETA PEDAGOGICA(PEDCARD)** - se compone de una fila con el nombre de los integrantes del curso, la cantidad de lecciones que contiene el grupo.
 
