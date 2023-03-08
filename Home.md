@@ -55,17 +55,19 @@ _ejemplos visuales_
 
 **VISTA DEL ADMINISTRATIVO** - contendrá un espacio en 
 
-**VISTA DEL INSTRUCTOR** - mostrara un espacio con acceso directo a los grupos asignados, con un color que identifique su estado de pace y  con posibilidad de modificar solo las lecciones asignadas. tendrá un espacio donde se mostrara los grupos asignados para el día siguiente
+**VISTA DEL INSTRUCTOR** - mostrara un espacio con acceso directo a los grupos asignados, con un color que identifique su estado de pace y  con posibilidad de modificar solo las lecciones asignadas. a un lado de acceso directo tendrán un botón que almacenara el link de la clase virtual y lo redireccionara a la plataforma de video conferencia cuando se cumpla la hora de inicio de la clase, donde este será el encargado de iniciar la sesión. tendrá un espacio donde se mostrara los grupos asignados para el día siguiente
 
-**VISTA DENTRO DEL GRUPO/TARJETA PEDAGOGICA(PEDCARD)** - se compone de una fila con el nombre de los integrantes del curso, la cantidad de lecciones que contiene el grupo.
+**VISTA DE LA LECCION** - en esta vista el instructor podrá iniciar y finalizar la lección. así mismo, ingresar y guardar la información recopilada de la clase (asistencias, actividades y caja de comentarios).
+
+**VISTA DENTRO DEL GRUPO/TARJETA PEDAGOGICA(PEDCARD)** - se compone de una fila con el nombre de los integrantes del curso, la cantidad de lecciones que contiene el grupo (donde se vean las asignadas y no asignadas) en forma de columna.
 
 **VISTA DEL HORARIO** - 
 
-**VISTA DE LA LECCION** - 
+
 
 **VISTA DEL CONTROL DE NOTAS** - 
 
-**VISTA DEL ESTUDIANTE** - 
+**VISTA DEL ESTUDIANTE** - se mostrara un espacio donde se visualizara el curso al cual pertenece, junto con los detalles del mismo. tendrán un botón que almacenara el link de la clase virtual y lo redireccionara a la plataforma de video conferencia cuando se cumpla la hora de inicio de la clase.
 
 **VISTA DE NOVEDADES** -
 
