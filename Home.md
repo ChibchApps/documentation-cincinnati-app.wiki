@@ -23,7 +23,7 @@
 
 **GRUPOS** - contiene numero de lecciones vendidas, material académico (libro), lecciones por unidad, Viewpoints*, lecciones de review* y el tamaño de los módulos* (* depende de si material o libro requiere). el **Pace** del grupo se calcula curso del mismo. el numero de lecciones vendidas debe ser igual a la suma las lecciones por unidad + Viewpoints + lecciones de review.
 
-**PACE(paso o ritmo)** - debe ir asociado a un grupo. esto indica el estado en el que se encuentra el grupo (behind(atrasado) ahead(adelantado) on pace(ritmo normal))
+**PACE (paso o ritmo)** - debe ir asociado a un grupo. esto indica el estado en el que se encuentra el grupo (behind(atrasado) ahead(adelantado) on pace(ritmo normal))
 
 **PERSONAS** - pueden pertenecer a uno o mas cursos, pueden tener uno o mas roles.
 
@@ -45,9 +45,11 @@ ________________________________________________________________________________
 _ejemplo visual_
 ![Screenshot_1](https://user-images.githubusercontent.com/105226902/222768094-6dcf1435-45a7-4797-8d73-b47de1c6fd1e.jpg)
 
-**VISTA DENTRO DEL GRUPO/TARJETA PEDAGOGICA(PEDCARD)** - se compone de una fila con el nombre de los integrantes del curso, la cantidad de lecciones que contiene el grupo.
+**VISTA DEL ADMINISTRATIVO** - 
 
 **VISTA DEL INSTRCUTOR** - 
+
+**VISTA DENTRO DEL GRUPO/TARJETA PEDAGOGICA(PEDCARD)** - se compone de una fila con el nombre de los integrantes del curso, la cantidad de lecciones que contiene el grupo.
 
 **VISTA DEL HORARIO** - 
 
