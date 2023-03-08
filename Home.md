@@ -15,9 +15,9 @@
 
 **CALIFICACIONES DE UNIDADES (NOTAS)** - contiene habilidades calificables(pronunciación, gramática, fluidez, vocabulario, comprensión y presentación oral), el identificador del grupo, el estudiante, el instructor(docente) y la unidad.
 
-**ENTIDAD HABILIDADES COMUNICATIVAS(SKILLS)** - 
-
 **SETTINGS DEL REPORTE** - contiene las calificaciones de las unidades para su composición parcial o final, las asistencias acumuladas de las unidades. debe mostrar un mensaje por cada habilidad calificable que varia dependiendo del porcentaje obtenido.
+
+**ENTIDAD MENSAJE** - contiene mensajes que se mostraran en el reporte dependiendo del porcentaje obtenido de las habilidades calificables(pronunciación, gramática, fluidez, vocabulario, comprensión y presentación oral), también, los mensajes de descripción del nivel actual cursado (este se puede ver al final del reporte de progreso) debe ir asociado a reporte de progreso, al grupo 
 
 **GENERACION DE REPORTE** - se puede generar reporte de progreso parcial o final del nivel cursado por el estudiante y reporte de asistencias individuales o grupales.
 
@@ -55,17 +55,17 @@ _ejemplos visuales_
 
 **VISTA DEL ADMINISTRATIVO** - contendrá un espacio en 
 
-**VISTA DEL INSTRUCTOR** - mostrara un espacio con acceso directo a los grupos asignados, con un color que identifique su estado de pace y  con posibilidad de modificar solo las lecciones asignadas. a un lado de acceso directo tendrán un botón que almacenara el link de la clase virtual y lo redireccionara a la plataforma de video conferencia cuando se cumpla la hora de inicio de la clase, donde este será el encargado de iniciar la sesión. tendrá un espacio donde se mostrara los grupos asignados para el día siguiente
+**VISTA DEL INSTRUCTOR** - mostrara un espacio con acceso directo a los grupos asignados los cuales serán marcados con un color que identifique su estado de pace y  de desplegara la vista de la lecciones con posibilidad de modificar solo las lecciones asignadas. a un lado de acceso directo tendrán un botón que almacenara el link de la clase virtual y lo redireccionara a la plataforma de video conferencia cuando se cumpla la hora de inicio de la clase, donde este será el encargado de iniciar la sesión. tendrá un espacio donde se mostrara los grupos asignados para el día siguiente
 
 **VISTA DE LA LECCION** - en esta vista el instructor podrá iniciar y finalizar la lección. así mismo, ingresar y guardar la información recopilada de la clase (asistencias, actividades y caja de comentarios).
 
 **VISTA DENTRO DEL GRUPO/TARJETA PEDAGOGICA(PEDCARD)** - se compone de una fila con el nombre de los integrantes del curso, la cantidad de lecciones que contiene el grupo (donde se vean las asignadas y no asignadas) en forma de columna.
 
-**VISTA DEL HORARIO** - 
+**VISTA DEL HORARIO** - aquí se mostrara un listado de los grupos que toman clase el día siguiente al día de creación del horario de clases y el listado de instructores disponibles, en donde se procederá a hacer la asignación instructor con grupo y se tendrá en cuenta las novedades y la sesión.
 
+**VISTA DEL CONTROL DE NOTAS** - se mostrara un filtro para ubicar el grupo y la unidad. luego se despliega en forma de columna los estudiantes pertenecientes al grupo, y el una fila se adicionara el valor para cada habilidad calificable
+![Screenshot_4](https://user-images.githubusercontent.com/105226902/223848183-c0cbf780-4d3d-45ac-a866-1ec4e69af564.jpg)
 
-
-**VISTA DEL CONTROL DE NOTAS** - 
 
 **VISTA DEL ESTUDIANTE** - se mostrara un espacio donde se visualizara el curso al cual pertenece, junto con los detalles del mismo. tendrán un botón que almacenara el link de la clase virtual y lo redireccionara a la plataforma de video conferencia cuando se cumpla la hora de inicio de la clase.
 
