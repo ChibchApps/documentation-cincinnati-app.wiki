@@ -53,7 +53,7 @@ _ejemplos visuales_
 
 ![Screenshot_1](https://user-images.githubusercontent.com/105226902/222768094-6dcf1435-45a7-4797-8d73-b47de1c6fd1e.jpg)
 
-**VISTA DEL ADMINISTRATIVO** - contendrá un espacio en 
+**VISTA DEL ADMINISTRATIVO** - contendrá un espacio para acceder a los módulos que tengan permitido, en donde se visualizaran en la parte superior en forma de fila tipo botones con lista desplegable de navegación, y acceso a las vistas que tengan permiso
 
 **VISTA DEL INSTRUCTOR** - mostrara un espacio con acceso directo a los grupos asignados los cuales serán marcados con un color que identifique su estado de pace y  de desplegara la vista de la lecciones con posibilidad de modificar solo las lecciones asignadas. a un lado de acceso directo tendrán un botón que almacenara el link de la clase virtual y lo redireccionara a la plataforma de video conferencia cuando se cumpla la hora de inicio de la clase, donde este será el encargado de iniciar la sesión. tendrá un espacio donde se mostrara los grupos asignados para el día siguiente
 
