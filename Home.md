@@ -3,9 +3,9 @@
 
 **LECCIONES** - es la asociación de un espacio horario, un grupo, un instructor y una unidad. debe contener una caja de comentarios, tener un tipo(lección común(las que componen unidades), lección de Viewpoints o de propósito general o review) y las asistencias de estudiantes.
 
-**ESPACIO HORARIO** - debe contener una hora o tiempo y fecha especifica de una o mas lecciones.
+**ESPACIO HORARIO** - debe contener una hora o tiempo y fecha especifica de una o mas lecciones. debe ir asociado a lección y posiblemente a un grupo.
 
-**UNIDADES** - contiene varias lecciones, pertenecen a un material, un numero de unidades componen un modulo lectivo calificable en un reporte y contiene temas(cada tema tiene puntos).
+**UNIDADES** - contiene varias lecciones, pertenecen a un material o libro, un numero de unidades componen un modulo lectivo calificable en un reporte y contiene temas(cada tema tiene puntos).
 
 **LIBRO o MATERIAL** - puede contener muchas unidades, módulos calificables, temas(cada tema tiene puntos) y Viewpoints. debe estar asociado a un grupo y a un nivel.
 
@@ -17,19 +17,19 @@
 
 **SETTINGS DEL REPORTE** - contiene las calificaciones de las unidades para su composición parcial o final, las asistencias acumuladas de las unidades. debe mostrar un mensaje por cada habilidad calificable que varia dependiendo del porcentaje obtenido.
 
-**ENTIDAD MENSAJE** - contiene mensajes que se mostraran en el reporte dependiendo del porcentaje obtenido de las habilidades calificables(pronunciación, gramática, fluidez, vocabulario, comprensión y presentación oral), también, los mensajes de descripción del nivel actual cursado (este se puede ver al final del reporte de progreso) debe ir asociado a reporte de progreso, al grupo 
+**ENTIDAD MENSAJE** - contiene mensajes que se mostraran en el reporte dependiendo del porcentaje obtenido de las habilidades calificables(pronunciación, gramática, fluidez, vocabulario, comprensión y presentación oral), también, los mensajes de descripción del nivel actual cursado (este se puede ver al final del reporte de progreso) debe ir asociado a reporte de progreso y al grupo 
 
-**GENERACION DE REPORTE** - se puede generar reporte de progreso parcial o final del nivel cursado por el estudiante y reporte de asistencias individuales o grupales.
+**GENERACION DE REPORTE** - se puede generar reporte de progreso parcial o final del nivel cursado por el estudiante y reporte de asistencias individuales o grupales. debe contener los promedios equivalentes de cada item y va asociado con los settings del reporte, unidades, persona o usuario, grupo y mensaje.
 
-**GRUPOS** - contiene numero de lecciones vendidas, material académico (libro), lecciones por unidad, Viewpoints*, lecciones de review* y el tamaño de los módulos* (* depende de si material o libro requiere). el **Pace** del grupo se calcula curso del mismo. el numero de lecciones vendidas debe ser igual a la suma las lecciones por unidad + Viewpoints + lecciones de review.
+**GRUPOS** - contiene numero de lecciones vendidas, material académico (libro), lecciones por unidad, Viewpoints*, lecciones de review* y el tamaño de los módulos* (* depende de si material o libro requiere). el calculo de lecciones por unidad se realiza con las lecciones vendidas entre el numero de unidades del material. el numero de lecciones vendidas debe ser igual a la suma las lecciones por unidad + Viewpoints + lecciones de review. debe ir asociado con usuario, pace y control de notas.
 
 **PACE (paso o ritmo)** - debe ir asociado a un grupo. esto indica el estado en el que se encuentra el grupo (behind(atrasado) ahead(adelantado) on pace(ritmo normal))
 
 **PERSONAS** - pueden pertenecer a uno o mas cursos, pueden tener uno o mas roles.
 
-**ROLES** - roles(estudiante, instructor, administrativo, administrador global) uno o varios rol pueden ser asignados a un usuario de la empresa, cada rol tiene sus alcances permisivos.
+**ROLES** - roles(estudiante, instructor, administrativo, administrador global) uno o varios rol pueden ser asignados a un usuario de la empresa, cada rol tiene sus alcances permisivos. debe ir asociado a usuario y/o persona.
 
-**ENTIDAD USUARIO** - seria necesaria para el sign in, el sign out, sign up and forgot password.
+**ENTIDAD USUARIO** - seria necesaria para el sign in, el sign out, sign up and forgot password. debe almacenar la información de registro de cada usuario, va unida con la entidad persona.
 
 **CONTROL DE ACCESO** - **Administrador global**: accede a todas las funcionalidades y módulos del aplicativo. también podrá asignar permisos específicos. **Administrativo e Instructor**: accede a módulos específicos y de su área de funciones (actualizar información en especifico, permisos para ver información, entre otras). genera reportes y certificados.
 
