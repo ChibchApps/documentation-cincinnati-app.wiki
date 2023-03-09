@@ -69,7 +69,7 @@ _ejemplos visuales_
 
 **VISTA DEL ESTUDIANTE** - se mostrara un espacio donde se visualizara el curso al cual pertenece, junto con los detalles del mismo. tendrán un botón que almacenara el link de la clase virtual y lo redireccionara a la plataforma de video conferencia cuando se cumpla la hora de inicio de la clase.
 
-**VISTA DE NOVEDADES** -
+**VISTA DE NOVEDADES** - esta vista debe tener una opción desplegable donde aparezcan los tipos de novedades y se pueda seleccionar. dependiendo del tipo de novedad deberá aparecer una acción, restringir instructores con grupos o registrar cambios o novedades de programación de grupos
 
 **VISTA DEL REPORTE** -  
 
