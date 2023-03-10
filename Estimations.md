@@ -93,9 +93,11 @@
 41. Components [5]
 42. Routing [2]
 
-# Work to do
+## Work to do
 191 days
+
 19,1 Weeks for 2 Devs
+
 4,7 Months for 2 Devs
 
 5 Month approx
