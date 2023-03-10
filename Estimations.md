@@ -14,7 +14,7 @@ Story Point = day of work
 10. Create User [1]
 11. Forgot Password [2]
 
-## Academic
+## Academic [63]
 1. Skills Crud [2]
 2. Study Material Crud [2]
 3. Activity Crud [2]
