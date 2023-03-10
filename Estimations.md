@@ -81,6 +81,7 @@
 31.	News List View [2]
 32.	Student Interface View (group detail and botton with meeting’s link) [3]
 33.	Instructor Interface View (div with today’s assigned groups and tomorrow’s groups) [3]
+34. Administratives Interface View [2]
 35.	Confirmation and Accions Modal View [2]
 36.	Page 404 View [2]
 
